@@ -56,12 +56,12 @@ Redis安裝完成後，會有預設的設定檔讓它可以正常的執行，但
 
 接下來列出的幾個設定值是需要調整的
 
-bind 127.0.0.1 - 這個要改成這部機器的實際IP，不然其他機器是連不進來的
+* bind 127.0.0.1 - 這個要改成這部機器的實際IP，不然其他機器是連不進來的
 
-port 6379 - 如果你會在同一台主機上跑多個instance，那麼port就一定要分別設定不一樣的
+* port 6379 - 如果你會在同一台主機上跑多個instance，那麼port就一定要分別設定不一樣的
 
-memory <bytes> - 設定可用的RAM上限，比如主機有16G，你希望Redis使用8G，剩餘的保留給OS及其他服務，那就設定為memory 8g
+* memory <bytes> - 設定可用的RAM上限，比如主機有16G，你希望Redis使用8G，剩餘的保留給OS及其他服務，那就設定為memory 8g
 
-maxmemory-policy noeviction - 配合memory的設定，要設定RAM不足時的回收機制，建議用 maxmemory-policy volatile-lru
+* maxmemory-policy noeviction - 配合memory的設定，要設定RAM不足時的回收機制，建議用 maxmemory-policy volatile-lru
 
 改完設定存檔後要重新Redis，新設定才會生效
